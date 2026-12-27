@@ -70,8 +70,8 @@ decided they want to regularly spam requests.
 
 `json/` is an export from
 [CrossReferences.org](https://github.com/CrossReferences-org/bible-cross-references),
-built on the Treasury of Scripture Knowledge. Cross-reference data ©
-CrossReferences.org, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+built on the Treasury of Scripture Knowledge. Cross-reference data
+from CrossReferences.org, public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
 Frozen snapshot. Corrections belong in the data repository, not here.
 
 Bible texts: KJV, BSB and AOV, all public domain.
