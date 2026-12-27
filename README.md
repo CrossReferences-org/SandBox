@@ -72,6 +72,6 @@ decided they want to regularly spam requests.
 [CrossReferences.org](https://github.com/CrossReferences-org/bible-cross-references),
 built on the Treasury of Scripture Knowledge. Cross-reference data ©
 CrossReferences.org, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Frozen snapshot. Corrections belong in the data repository, not here.
+Frozen snapshot (newer releases are CC0). Corrections belong in the data repository, not here.
 
 Bible texts: KJV, BSB and AOV, all public domain.
